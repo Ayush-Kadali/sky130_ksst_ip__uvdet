@@ -1,0 +1,8 @@
+# simulator output, made again by running the testbenches
+*.raw
+*.log
+simulation/
+xschem_sim/
+.DS_Store
+.spiceinit
+*.ext
