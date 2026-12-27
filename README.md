@@ -20,6 +20,8 @@ The detector has two output flags. The first flag shows the state of the supply 
 
 ## Current state
 
-The 3.3 V inverter is drawn and has passed its test in simulation. It is in `schematic/xschem/inv33.sch`. A single transistor has also been measured in simulation, and that test is in `testbenches/xschem/nmos_test.sch`. The logic gates come next, followed by the resistor chain.
+The 3.3 V inverter is drawn and has passed its test in simulation. It is in `schematic/xschem/inv33.sch`. A single transistor has also been measured in simulation, and that test is in `testbenches/xschem/nmos_test.sch`.
+
+The two-input and three-input NOR gates are drawn, and both give the right output for every combination of inputs. The transmission gate, which is the switch that will select the trip point, is drawn as well. In simulation at room temperature its resistance stays below 1.5 kΩ for inputs from 0.1 V to 3.2 V. These cells are in `nor2_33.sch`, `nor3_33.sch` and `tgw.sch` in the same folder as the inverter. The resistor chain comes next.
 
 This block is designed for the Chipalooza Challenge #4 with the open-source tools xschem and ngspice.
